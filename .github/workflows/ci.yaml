@@ -28,7 +28,7 @@ jobs:
           paraglide: true
 
       - name: Setup Tombi
-        uses: tombi-toml/setup-tombi@8ddc6b91b6fa3ad0ce192a68b409930851e4886c # v1.11.2
+        uses: tombi-toml/setup-tombi@3a3091358dce30045a606a22c630fa570fafe840 # v1.12.4
 
       - name: Lint
         run: bun lint
